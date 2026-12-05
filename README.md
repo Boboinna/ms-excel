@@ -18,8 +18,6 @@ Three hands-on Excel projects covering business reporting, data cleaning and tea
 
 A one-page dashboard built on 300 orders across 5 Kenyan regions, 4 product categories and 12 products (2025).
 
-![Sales dashboard](01-sales-dashboard/screenshots/dashboard.png)
-
 **What it shows**
 - KPI cards: total revenue, orders, units sold, average order value
 - Revenue and units by region, category, month and product, with share % and product rankings
@@ -35,8 +33,6 @@ A one-page dashboard built on 300 orders across 5 Kenyan regions, 4 product cate
 ## 2. Customer Data Cleaning
 
 A messy customer export (118 rows) cleaned using formulas only, with a before/after summary.
-
-![Cleaning summary](02-data-cleaning/screenshots/summary.png)
 
 **Problems fixed**
 - Extra spaces and inconsistent capitalisation in names
@@ -58,8 +54,6 @@ The `Steps_Log` sheet lists each issue, the formula used and the equivalent Powe
 ## 3. Gradebook & Formula Lab
 
 A teaching resource: a gradebook for 30 students and a lab that explains common Excel formulas one by one.
-
-![Formula Lab](03-gradebook-formula-lab/screenshots/formula-lab.png)
 
 **Gradebook**
 - Editable assessment weights, pass mark and grade bands on the `Assumptions` sheet
